@@ -124,7 +124,7 @@ function drawCountries(container, pathGenerator) {
 </details>
 
 ## Stap 2
-Clean mijn data in Javascript (zie mijn readme)
+Clean mijn data in Javascript [zie mijn readme](https://github.com/RoyCsuka/frontend-data)
 
 ## Stap 3
 Met de setUpCenturys(data) functie geef ik de data mee die schoongemaakt & getransfomeerd is en maak ik een input veld aan met D3 met daarin radio buttons. Ik heb naar [Laurens](https://beta.vizhub.com/RoyCsuka/41ed839f714c4767bec2c53fe51f1713?edit=files&file=index.js) zijn voorbeeld gekeken en heb er de volgende stukjes uitgehaald:
