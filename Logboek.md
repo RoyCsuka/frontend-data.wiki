@@ -72,6 +72,7 @@ Naar deze code gegaan:
    - De minimale en maximale waarde van het aantal items terug
    - De HTML titel elementen aanpassen op basis van de nieuwe data
    - Op de geselecteerde item .active gezet en het witte blok op de achtergrond mee laten bewegen (zie gif hieronder)
+
 ![Gif van witte blok](https://i.gyazo.com/0b43a3b4f221162d106a84f35bde9eb0.gif)
 
 ## Vrijdag
