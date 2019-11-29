@@ -188,7 +188,7 @@ function clickFirstItem(){
 }
 ```
 
-## 5
+## Stap 5
 Nu .on('change', selectionChanged) is getriggerd als het element is aangemaakt wordt de selectionChanged() functie uitgevoerd die de volgende dingen doet:
 
 ### Checkt wat de waarde is
@@ -218,6 +218,7 @@ De code hieronder gaat opzoek naar de key die overeen komt met "this.value" in d
 // Laurens heeft mij hiermee geholpen
 let arrOfSelectedData = data.find(element => element.key == this.value);
 ```
+
 ### Toon geklikte jaartal + het totaal aantal objecten
 In mijn titel staat namelijk het volgende:
 ![Titel van de waards](https://i.gyazo.com/d3bb5ce5aa1bb1cfe6bf9edd93b2b8de.png)
@@ -244,6 +245,7 @@ let amountOfCountryValues = arrOfSelectedData.values.map(e => e.value).map(v => 
 let amountOfAllItems = d3.sum(amountOfCountryValues)
 document.querySelector('p b:first-of-type').innerHTML =  amountOfAllItems;
 ```
+
 ### Minimale waarde en maximale waarde om de scale te bepalen van de cirkels
 Hieronder bereken ik de minimale en maximale waarde door de waardes op te roepen die ik in een variabele heb gezet ```(let arrOfSelectedData = data.find(element => element.key == this.value);```.
 
@@ -258,6 +260,7 @@ Hieronder bereken ik de minimale en maximale waarde door de waardes op te roepen
             return d3.ascending(a.value, b.value);
         })[0].value;
 ```
+
 Wat de D3 functie hierboven doet is het volgende:
 1. Geef aan wat de enteries zijn en zet de functie in een variabele
 ```let max = d3.entries(amountOfCountryValues)```
@@ -289,6 +292,7 @@ Dit witte blok verplaats ik door een functie aan te roepen die "moveWhiteBlok()"
 **Hoe deze functie eruit ziet:**
 
 ```
+
 // https://developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect
 function moveWhiteBlok(){
     let getTop = document.querySelector('.active').getBoundingClientRect().top;
