@@ -19,7 +19,8 @@ Hieronder het begin van mijn enter.
 Dit is de enter die allemaal 'circle' elementen aanmaakt. Door _voor_ de enter 'circles' aan te roepen (de variabele die ik aan het begin heb aangemaakt).
 
 Daarna zet ik attributen op mijn svg element zoals hier onder te zien is:
-_**note:**_ De derde regel roep ik een functie aan die ervoor zorgt dat elke cirkel op basis van de data die die binnen krijgt een minimale en een maximale waarde van de array aan roept en daarna een range neer zet van het aantal pixel deze maximaal mag worden. code daarvan ziet er zo uit: ```const scale = d3.scaleLinear().domain([ min, max ]).range([ 15, 90 ]);```
+_**note:**_ De derde regel roep ik een functie aan die ervoor zorgt dat elke cirkel op basis van de data die die binnen krijgt een minimale en een maximale waarde van de array aan roept en daarna een range neer zet van het aantal pixel deze maximaal mag worden. code daarvan ziet er zo uit:
+```const scale = d3.scaleLinear().domain([ min, max ]).range([ 15, 90 ]);```
 
 ```
 .attr('cx', d => projection([d.contLong, d.contLat])[0])
