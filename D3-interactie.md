@@ -283,6 +283,7 @@ Dit stukje hieronder heeft kris geschreven ik snap niet helemaal wat het doet ma
 
 ### Het witte blok achter de selectie verplaatsen naar de juiste positie
 ![Gif van witte blok](https://i.gyazo.com/0b43a3b4f221162d106a84f35bde9eb0.gif)
+
 Dit witte blok verplaats ik door een functie aan te roepen die "moveWhiteBlok()" heet
 
 **Hoe deze functie eruit ziet:**
