@@ -1,1 +1,0 @@
-Zonder enige oefening of tutorial te volgen ben ik gewoon meteen in D3 gedoken die 
