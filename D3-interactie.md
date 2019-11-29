@@ -62,6 +62,7 @@ Hierboven worden verschillende functies stap voor stap uitgevoerd.
 Teken eerst de map d.m.v. een module die Laurens geschreven heeft. De enige code die ik hieraan veranderd heb is hieronder te vergelijken. Als externe bron heb ik deze code ook gebruikt: http://bl.ocks.org/piwodlaiwo/c0e10c375a7704f18b1bc813bc5eeddb
 
 <details><summary>Wat ik van Laurens zijn code heb gebruikt</summary>
+
 ```
 function drawCountries(container, pathGenerator) {
   d3.json('DIT HEB IK VERANDER').then(data => {
@@ -81,12 +82,14 @@ function drawCountries(container, pathGenerator) {
 
 <details><summary>Wat ik van de externe code van het internet heb gebruikt</summary>
 Een andere JSON file ingeladen (https://piwodlaiwo.github.io/topojson//world-continents.json) en in Laurens zijn code vervangen.
+
 ```
 d3.json('https://piwodlaiwo.github.io/topojson//world-continents.json')
 ```
 </details>
 
 <details><summary>Mijn uiteindelijke code</summary>
+
 ```
 import { geoPath } from 'd3'
 import { feature } from 'topojson'
@@ -127,6 +130,7 @@ Clean mijn data in Javascript (zie mijn readme)
 Met de setUpCenturys(data) functie geef ik de data mee die schoongemaakt & getransfomeerd is en maak ik een input veld aan met D3 met daarin radio buttons. Ik heb naar [Laurens](https://beta.vizhub.com/RoyCsuka/41ed839f714c4767bec2c53fe51f1713?edit=files&file=index.js) zijn voorbeeld gekeken en heb er de volgende stukjes uitgehaald:
 
 <details><summary>Laurens zijn code</summary>
+
 ```
 //This awesome function makes dynamic input options based on our data!
 //You can also create the options by hand if you can't follow what happens here
